@@ -5,8 +5,8 @@
 💡I enjoy bridging the gap between low-level performance and intelligent systems—whether that means studying Operating Systems and Distributed Databases, or exploring Deep Reinforcement Learning and modern AI applications. Alongside my studies, I act as a teaching assistant for the Logic for Computing course and serve as a peer mentor in the PET program.
 
 ## 🔧 Skills
-*   **Languages:** Java, C, SQL, Prolog, Haskell, Python, HTML.
-*   **Core Interests:** Operating Systems, Distributed Databases, Data Structures, and Deep Reinforcement Learning.
+*   **Languages:** Java, C, SQL, Prolog, Python, HTML.
+*   **Core Interests:** Operating Systems, Databases, Data Structures, Artificial Intelligence.
 
 📫 alexandrejr757@gmail.com
 
